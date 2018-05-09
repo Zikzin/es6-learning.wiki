@@ -50,7 +50,11 @@
 [12,2,60] -- [不及格,不及格,及格]
 [45,2,3] -- [{name:'blue',lever: 0, role:0},{name:'red',lever: 1, role:0},{name:'gold',lever: 0, role:0}]
 
-### reduce（汇总）
+### reduce（汇总）:一堆出来一个
+- 算个总数 [12,20] => 32
+- 算个平均数 [12,28] => 20
+
+
 
 ### filter（过滤器）
 
