@@ -72,7 +72,12 @@
 - 可以换行
 
 ## 5、面向对象
-
+- 多了class关键字、构造器和类分开了
+- class里面直接加方法
+- 最重要特性改变：继承的改变
+### 应用：react
+- 组件化--class
+- jsx==babel==browser.js
 
 ## 6、Promise
 
