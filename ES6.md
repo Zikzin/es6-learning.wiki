@@ -75,10 +75,22 @@
 - 多了class关键字、构造器和类分开了
 - class里面直接加方法
 - 最重要特性改变：继承的改变
-### 应用：react
-- 组件化--class
-- jsx==babel==browser.js
 
+### 应用：react
+- 组件化--组件主要以class的形式存在
+- 强依赖于jsx==babel==browser.js
+
+## json对象
+### 两个方法
+- JSON.stringify(json)：转换成字符串
+- JSON.parse：将字符串转换成json
+### json的标准写法：
+- （1）只能用双引号 
+- （2）所有的名字都必须用引号包起来
+### json的简写
+- 名字跟值一样的时候可以只写一个：
+  `let a = 12; let b = 2; let json={a:a,b:b,c:55};`
+  `let json={a:a,b:b,c:55};` 可简写成`let json={a,b,c:55};`
 ## 6、Promise
 
 
