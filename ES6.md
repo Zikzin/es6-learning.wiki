@@ -81,17 +81,30 @@
 - 强依赖于jsx==babel==browser.js
 
 ## json对象
+
 ### 两个方法
 - JSON.stringify(json)：转换成字符串
 - JSON.parse：将字符串转换成json
+
 ### json的标准写法：
 - （1）只能用双引号 
 - （2）所有的名字都必须用引号包起来
+`如：{"a":12,"b":3}; 和 {"a":"abc","b":5}`
+
+
 ### json的简写
-- 名字跟值一样的时候可以只写一个：
+- 简写1：名字（key）跟值(value) 一样的时候可以只写一个：
   `let a = 12; let b = 2; let json={a:a,b:b,c:55};`
   `let json={a:a,b:b,c:55};` 可简写成`let json={a,b,c:55};`
-## 6、Promise
+- 简写2：如果json理由方法 冒号跟function一起删
+   `let json={a:12,show:function(){alert(this.a)}};`可以简写成：
+   `let json={a:12,show(){alert(this.a)}};`
+
+## 6、Promise--消除异步操作，用同步的方式，来书写异步代码。
+- 异步请求：操作之间没啥关系，同时进行多个操作；代码更复杂
+- 同步：同时只能做一件事；代码简单
+
+
 
 
 ## 7、generator
